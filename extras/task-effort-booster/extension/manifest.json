@@ -1,0 +1,18 @@
+{
+  "manifest_version": 3,
+  "name": "GemBridge Task Effort Booster",
+  "version": "0.1.0",
+  "description": "Upgrade Gemini Web Task mode thinking effort (Low/Medium/High) without Tampermonkey.",
+  "content_scripts": [
+    {
+      "matches": [
+        "https://gemini.google.com/*"
+      ],
+      "js": [
+        "task-effort-booster.js"
+      ],
+      "run_at": "document_start",
+      "world": "MAIN"
+    }
+  ]
+}
